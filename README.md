@@ -20,3 +20,5 @@ Use localhost for manual paths and keystore passwords.
 ## Read the results
 
 Red: a match was found. Green: no match in this store. Amber: check incomplete.
+
+The eMudhra Certificate Compromise Check uses the same root CA names as the OpenJDK CheckCerts.java utility referenced in Oracle’s guidance. The WAR adds a WebLogic UI, custom keystore discovery, and a public-key fingerprint check for known compromised intermediate certificates.
